@@ -1,0 +1,8 @@
+torch
+torchvision
+opencv-python-headless
+pygame
+python-dotenv
+google-genai
+timm
+mobile-sam @ git+https://github.com/ChaoningZhang/MobileSAM.git

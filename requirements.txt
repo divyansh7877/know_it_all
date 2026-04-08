@@ -6,3 +6,7 @@ python-dotenv
 google-genai
 timm
 mobile-sam @ git+https://github.com/ChaoningZhang/MobileSAM.git
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
